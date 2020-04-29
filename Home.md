@@ -1,5 +1,5 @@
-Welcome to the ubuntu-tools wiki!
+# Welcome to the ubuntu-tools wiki!
 
-I started this in 2020.
+I started this i.e. the wiki in 2020.
 
-My first page relates to whatsnew.
+My first page relates to [whatsnew](https://github.com/dfl1955/ubuntu-tools/wiki/whatsnew).
