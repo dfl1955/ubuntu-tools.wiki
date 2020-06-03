@@ -4,7 +4,7 @@ This group of scripts consists of numerous programs used to configure and manage
 
 On [Service Management](https://github.com/dfl1955/ubuntu-tools/wiki/Service-Management), includes service definition files for deluge & noip dupc.
 
-A page on [whatsnew](https://github.com/dfl1955/ubuntu-tools/wiki/whatsnew), a program to list user installed programs/packages.
+On [whatsnew](https://github.com/dfl1955/ubuntu-tools/wiki/whatsnew), a program to list user installed programs/packages.
 
 I have documented [whatsmyip](https://github.com/dfl1955/ubuntu-tools/wiki/whatsmyip), which lists the ip address.
 
