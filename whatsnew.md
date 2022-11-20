@@ -37,7 +37,7 @@ This might be useful for Raspbian.
 
 `apt list --installed | grep -v automatic | cut -f1 -d"/" > installed.packages.notautomatic`
 
-but would need to be run the instant after the first boot. 
+but would need to be run the instant after the first boot. This https://github.com/termux/termux-packages/issues/674 also applies and has alternate runes.
 
 I originally sought with Raspbian to obtain a manifest from a remote source and use this as my source for those packages bundled with the install. There is a lot of code around in these programs that was inserted to support this functionality. It needs to be remediated. 
 
