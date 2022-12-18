@@ -48,5 +48,7 @@ whatsnew.db is meant to control if the program uses a remote fetch for the manif
 
 /opt/etc/whatsnew.conf holds various parameters mainly resource locations
 
+I found https://linuxhint.com/list-installed-packages-raspberry-pi/ which describes using apt-mark on a raspberry pi.
+
 
 
