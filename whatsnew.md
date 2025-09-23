@@ -1,5 +1,9 @@
 # WhatsNew
 
+## Meta
+
+Ver 1.9 is installed on Raspian 2025, Ver 1.8 is installed on Ubuntu 24
+
 ## Description
 
 I tried to write a script that lists those packages installed by me after the initial boot. This would help me rebuild the image  if needed. This was meant to work on various distributions, but most importantly Raspbian and Elementary as their distribution upgrade processes were complex, difficult and destructive.
