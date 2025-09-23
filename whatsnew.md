@@ -2,7 +2,7 @@
 
 ## Meta
 
-Ver 1.9 is installed on Raspian 2025, Ver 1.8 is installed on Ubuntu 24
+Ver 1.9 is installed on Raspian 2025, Ver 1.8 is installed on Ubuntu 24 & hosted here 22/9/2025
 
 ## Description
 
