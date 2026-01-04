@@ -70,6 +70,8 @@ I found [list installed packages raspberry pi](https://linuxhint.com/list-instal
 
 ## See also 
 
+https://thelinuxcode.com/list-installed-packages-raspberry-pi/
+
 https://www.cyberciti.biz/faq/apt-get-list-packages-are-installed-on-ubuntu-linux/
 
 https://askubuntu.com/questions/17012/is-it-possible-to-get-a-list-of-most-recently-installed-packages
