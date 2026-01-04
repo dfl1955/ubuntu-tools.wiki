@@ -60,6 +60,10 @@ but would need to be run the instant after the first boot. This https://github.c
 
 I originally sought with Raspbian to obtain a manifest from a remote source and use this as my source for those packages bundled with the install. There is a lot of code around in these programs that was inserted to support this functionality. It needs to be removed. 
 
+On raspbian, I had problems with comm, and wrote tcomm.tcl to do the work. 
+
+This is a mess and needs to be tidied up. 
+
 ## Additional Files
 
 whatsnew.db is meant to control if the program uses a remote fetch for the manifest or not
