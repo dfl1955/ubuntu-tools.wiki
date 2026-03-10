@@ -84,7 +84,4 @@ https://askubuntu.com/questions/17012/is-it-possible-to-get-a-list-of-most-recen
 
 [Raspian & APT](https://davelevy.info/wiki/raspian-apt/) on my wiki, not so useful as it was not extended to cover this functionality.
 
-
-
-
-
+I also ran a google gemini query, "On debian linux, are there commands or packages that list those programs installed after the intial installation, and how does one list those packages that have been installed since 1st install?"
